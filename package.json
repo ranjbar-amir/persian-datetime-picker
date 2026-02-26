@@ -1,0 +1,28 @@
+{
+  "name": "@ranjbar.amir/persian-datetime-picker",
+  "version": "1.0.1",
+  "description": "Modern Persian (Jalali) DateTime Picker for Vue 3",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.es.js",
+  "types": "index.d.ts",
+  "files": [
+    "dist",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "build": "vite build"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.10",
+    "jalaliday": "^2.0.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "vue": "^3.4.0",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
